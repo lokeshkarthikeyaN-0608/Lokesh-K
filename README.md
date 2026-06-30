@@ -128,9 +128,9 @@ A CRUD application to manage student records.
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-* Email: [YOUR_EMAIL@example.com](mailto:YOUR_EMAIL@example.com)
+* GitHub: https://github.com/lokeshkarthikeyaN-0608
+* LinkedIn: https://www.linkedin.com/in/lokesh-k-47b129411?utm_source=share_via&utm_content=profile&utm_medium=member_android
+* Email: lokeshkarthikeyan16561@gmail.com
 
 ---
 
