@@ -100,9 +100,9 @@ A CRUD application to manage student records.
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lokeshkarthikeyaN-0608&show_icons=true&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=github_dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshkarthikeyaN-0608&layout=compact&theme=github_dark)
 
 ---
 
@@ -129,9 +129,5 @@ A CRUD application to manage student records.
 ## 📫 Connect With Me
 
 * GitHub: https://github.com/lokeshkarthikeyaN-0608
-* LinkedIn: https://www.linkedin.com/in/lokesh-k-47b129411?utm_source=share_via&utm_content=profile&utm_medium=member_android
+* LinkedIn: https://www.linkedin.com/in/lokesh-k-47b129411
 * Email: lokeshkarthikeyan16561@gmail.com
-
----
-
-> *"Code. Learn. Build. Repeat."* 🚀
